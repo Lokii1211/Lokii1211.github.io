@@ -1,13 +1,14 @@
-# Lokeshkumar D — Agentic AI Engineer & Full-Stack Builder
+# Lokeshkumar D — AI Engineer | LLM Apps, RAG & AI Agents in Production
 
-> Portfolio and technical summary of Lokeshkumar D (Loki), an Agentic AI Engineer and full-stack developer based in Coimbatore, Tamil Nadu, India. He builds production multi-agent systems, RAG pipelines, and computer vision architectures. Available for full-time AI Engineering roles and freelance AI MVP development.
+> Portfolio and technical summary of Lokeshkumar D (Loki), an AI Engineer based in Coimbatore, Tamil Nadu, India (Tamil + English). He builds LLM apps, RAG pipelines and AI agents in production — 5 live systems — and sells: freelance brand marketing (Meta Ads, Google Ads) across 2 Instagram accounts driving ~100% additional monthly sales/clients. Positioning: "I build AI systems and sell. Most people do one." Available for AI Engineer / Forward Deployed Engineer roles and freelance AI + marketing projects.
 
 ## Identity & Background
 
 - **Name**: Lokeshkumar D (Loki)
-- **Role**: Agentic AI Engineer & Full-Stack Developer
+- **Role**: AI Engineer (LLM Apps, RAG, AI Agents) · Forward Deployed Engineer fit · Brand Marketer (Meta/Google Ads)
+- **Languages**: Tamil, English
 - **Location**: Coimbatore, Tamil Nadu, India (Open to remote and relocation)
-- **Education**: B.Tech in Information Technology, Sri Krishna College of Technology (SKCT), Coimbatore (2023–2027, CGPA 7.3/10)
+- **Education**: B.Tech in Information Technology, Sri Krishna College of Technology (SKCT), Coimbatore (2023–2027, CGPA 8.3/10)
 - **Honors**: UIDAI National Data Hackathon 2026 (Led Team Neural Breach analyzing 4.94M+ Aadhaar records), VEL IDEAFORGE 2K26 National Finalist (SkillSync AI Career Guidance Platform)
 
 ## Core Technical Specializations
