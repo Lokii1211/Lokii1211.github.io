@@ -40,3 +40,9 @@ if(!reduced&&window.matchMedia("(hover:hover)").matches){
   });
 }
 })();
+/* Parallax orbs + hero float */
+(function(){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var orbs=document.querySelectorAll(".orb"),hero=document.querySelector(".hero-card");
+window.addEventListener("scroll",function(){var y=window.scrollY;orbs.forEach(function(o,i){o.style.translate="0 "+(y*(0.04+i*0.03))+"px";});},{passive:true});
+if(hero){hero.animate([{transform:"translateY(0)"},{transform:"translateY(-10px)"},{transform:"translateY(0)"}],{duration:5200,iterations:Infinity,easing:"ease-in-out"});}
+})();
